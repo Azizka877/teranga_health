@@ -1,0 +1,1 @@
+export { apiClient, uploadFile } from '@/features/auth/api/apiClient';
